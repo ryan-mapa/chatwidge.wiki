@@ -13,6 +13,10 @@
 - React + Redux
 - how to add styles?
 
+- lib takes take config obj (includes user)
+- on mount fire api call to log in user
+- register app and give api key to enable app to auth user
+
 # Backend
 - new token assigned on login?
 - workspace tied to app?
